@@ -1,0 +1,10 @@
+[Unit]
+Description=Sound Keeper
+After=pipewire.service wireplumber.service
+
+[Service]
+ExecStart=%h/.local/bin/soundkeeper
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
